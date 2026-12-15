@@ -1,16 +1,15 @@
 #include <iostream>
 #include <vector>
 #include <string>
-#include <cstdlib>
-#include <cctype>
-#include <ctime>
-#include <algorithm>
+
 #include "functions.h"
 
 using namespace std;
 
-int CREATE_MAIN_MENU(const vector<string> & choices, string title){
-    int choice_value;
+const string ACCOUNT_USERNAME = "MJadmin123";
+const string ACCOUNT_PASSWORD = "password123";
+
+void CREATE_MAIN_MENU(const vector<string> & choices, string title){
 
     cout << "\n========== "<< title <<" ==========\n";
 
@@ -19,10 +18,6 @@ int CREATE_MAIN_MENU(const vector<string> & choices, string title){
     }
 
     cout << "\n===============================\n";
-    cout << "Enter choice: ";
-    cin >> choice_value;
-
-    return choice_value;
 }
 
 void clearScreen(){
@@ -32,3 +27,21 @@ void clearScreen(){
         system("clear");
     #endif
 }
+
+
+bool ACCOUNT_LOGIN(){
+    string username, password;
+
+    cout << "Enter your username: ";
+    cin >> username;
+
+    cout << "Enter your password: ";
+    cin >> password;
+
+    if(username == ACCOUNT_USERNAME && password == ACCOUNT_PASSWORD){
+        return true;
+    } else{
+        return false;
+    }
+}
+

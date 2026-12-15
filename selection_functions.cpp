@@ -69,18 +69,29 @@ void selection_function_4(){
 }
 
 void selection_function_5(){
-    int num1, num2;
+     int num1, num2, num3;
 
-    cout << "Enter your first Number: ";
+    cout << "Input your first number: ";
     cin >> num1;
 
-    cout << "\nEnter your second Number: ";
+    cout << "Input your second number: ";
     cin >> num2;
 
-    if (num1 > num2) {
-        cout << "First number is Largest";
+    cout << "Input your third number: ";
+    cin >> num3;
+
+    if (num1 < num2) {
+        if (num1 < num3){
+            cout << "\nFirst Number is the smallest";
+        } else {
+            cout << "\nThird Number is the smallest";
+        }
     } else {
-        cout << "Second number is Largest";
+        if (num2 < num3){
+            cout << "\nSecond Number is smallest";
+        } else{
+            cout << "\nThird Number is smallest";
+        }
     }
 }
 

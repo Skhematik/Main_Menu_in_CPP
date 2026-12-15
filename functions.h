@@ -3,11 +3,18 @@
 
 #include <vector>
 #include <string>
+#include <iostream>
+#include <cctype>
+#include <cstdlib>
+#include <ctime>
+#include <algorithm>
 
 
-int CREATE_MAIN_MENU(const std::vector<std::string> & choices, std::string title);
+void CREATE_MAIN_MENU(const std::vector<std::string> & choices, std::string title);
 
 void clearScreen();
+
+bool ACCOUNT_LOGIN();
 
 // SEQUENCE
 void sequence_function_1();
