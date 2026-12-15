@@ -48,8 +48,8 @@ void appRun(){
     const vector<string> ITERATION_MAIN_MENU_BODY = {
         "Print Name 5 Times (Iterations)",
         "Print Numbers 1-5",
-        "Print Numbers 1 to N",
-        "Print Numbers N to M",
+        "Print Even Numbers 1 to N",
+        "Print Even Numbers N to M",
         "Odd Sum from 2 random Numbers",
         "Factorial of an Inputted Number",
         "Sum of all the Number Digits",
@@ -230,6 +230,7 @@ void appRun(){
                     break;
 
                 case 8:
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
                     selection_function_8();
                     cout << "\nAutomatically going back to Selection Main Menu...";
                     this_thread::sleep_for(chrono::seconds(3));

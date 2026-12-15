@@ -8,7 +8,7 @@ using namespace std;
 // SELECTION FUNCTIONS
 void selection_function_1(){
     int prelim, midterm, finals;
-    int average;
+    double average;
 
     cout << "Enter your Preliminary grade: ";
     cin >> prelim;
@@ -16,10 +16,10 @@ void selection_function_1(){
     cout << "\nEnter your Midterm grade: ";
     cin >> midterm;
 
-    cout << "\nEnter your FInals grade: ";
+    cout << "\nEnter your Finals grade: ";
     cin >> finals;
 
-    average = (prelim + midterm + finals) / 3;
+    average = (prelim + midterm + finals) / 3.0;
 
     cout << "\nThe Average of your grade is " << average << endl;
 
@@ -45,7 +45,7 @@ void selection_function_3(){
     cout << "Enter your Number: ";
     cin >> num;
 
-    if (num % 2 == 1) {
+    if (num % 2 != 0) {
         cout << "The number is Odd";
     } else {
         cout << "The number is Even";
@@ -63,8 +63,10 @@ void selection_function_4(){
 
     if (num1 > num2) {
         cout << "First number is Largest";
-    } else {
+    } else if(num1 < num2){
         cout << "Second number is Largest";
+    } else{
+        cout << "Both are Equal";
     }
 }
 
@@ -80,7 +82,9 @@ void selection_function_5(){
     cout << "Input your third number: ";
     cin >> num3;
 
-    if (num1 < num2) {
+    if(num1 == num2 && num2 == num3){
+        cout << "All are Equal";
+    } else if (num1 < num2) {
         if (num1 < num3){
             cout << "\nFirst Number is the smallest";
         } else {
@@ -97,7 +101,7 @@ void selection_function_5(){
 
 void selection_function_6(){
     int prelim, midterm, finals;
-    int average;
+    double average;
     double equivalentGrade;
 
     cout << "Enter your Preliminary grade: ";
@@ -107,33 +111,33 @@ void selection_function_6(){
     cout << "\nEnter your FInals grade: ";
     cin >> finals;
 
-    average = (prelim + midterm + finals) / 3;
+    average = (prelim + midterm + finals) / 3.0;
 
     cout << "\nThe Average of your grade is " << average << endl;
     cout << ((average >= 75) ? "You Passed" : "You Failed");
 
     //if..elseif stack for the conditions and initialization of equivalentGrade
-    if (average >= 97 && average <= 100) {
-        equivalentGrade = 1.0;
-    } else if (average >= 94 && average <= 96) {
-        equivalentGrade = 1.25;
-    } else if (average >= 91 && average <= 93) {
-        equivalentGrade = 1.5;
-    } else if (average >= 88 && average <= 90) {
-        equivalentGrade = 1.75;
-    } else if (average >= 86 && average <= 88) {
-        equivalentGrade = 2.0;
-    } else if (average >= 82 && average <= 84) {
-        equivalentGrade = 2.25;
-    } else if (average >= 79 && average <= 81) {
-        equivalentGrade = 2.5;
-    } else if (average >= 76 && average <= 78) {
-        equivalentGrade = 2.75;
-    } else if (average == 75) {
-        equivalentGrade = 3.0;
-    } else {
-        equivalentGrade = 5.0;
-    }
+    if (average >= 97) {
+            equivalentGrade = 1.0;
+        } else if (average >= 94) {
+            equivalentGrade = 1.25;
+        } else if (average >= 91) {
+            equivalentGrade = 1.5;
+        } else if (average >= 88) {
+            equivalentGrade = 1.75;
+        } else if (average >= 85) {
+            equivalentGrade = 2.0;
+        } else if (average >= 82) {
+            equivalentGrade = 2.25;
+        } else if (average >= 79) {
+            equivalentGrade = 2.5;
+        } else if (average >= 76) {
+            equivalentGrade = 2.75;
+        } else if (average >= 75) {
+            equivalentGrade = 3.0;
+        } else {
+            equivalentGrade = 5.0;
+        }
 
     cout << "\nThe equivalent grade is: " << equivalentGrade << endl;
 }
@@ -154,9 +158,9 @@ void selection_function_7(){
     } else if (temp < 30) {
         cout << "Normal";
     } else if (temp < 40) {
-        cout << "Its Hot";
+        cout << "It's Hot";
     }else {
-        cout << "Its very Hot";
+        cout << "It's very Hot";
     }
 }
 
@@ -167,7 +171,7 @@ void selection_function_8(){
 
     cout << "Salesman Name: ";
     getline(cin, salesman_name);
-    cout << "\nSalesman_Number: ";
+    cout << "\nSalesman Number: ";
     cin >> salesman_number;
     cout << "\nUnit Sold: ";
     cin >> unit_sold;
@@ -251,6 +255,7 @@ void selection_function_10(){
 
     cout << "Input a Letter: ";
     cin >> letter;
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
     //checks whether or not the character is an alphabet or not
     if (isalpha(letter)) {

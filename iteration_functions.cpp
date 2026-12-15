@@ -36,7 +36,7 @@ void iteration_function_3(){
 
 void iteration_function_4(){
     srand(time(0));
-    int N = (rand() % 100) + 1;
+    int N = (rand() % 99) + 1;
     int M = N + (rand() % (100 - N)) + 1;
 
     cout << "N is: " << N << endl;
@@ -51,7 +51,7 @@ void iteration_function_4(){
 
 void iteration_function_5(){
     srand(time(0));
-    int N = (rand() % 100) + 1;
+    int N = (rand() % 99) + 1;
     int M = N + (rand() % (100 - N)) + 1;
     int i = N;
     int odd_sum = 0;
@@ -72,7 +72,7 @@ void iteration_function_5(){
 
 void iteration_function_6(){
     int num;
-    long factorial = 1;
+    unsigned long long factorial = 1;
 
     cout << "Input a number: ";
     cin >> num;
@@ -103,10 +103,10 @@ void iteration_function_7(){
 }
 
 void iteration_function_8(){
-    int n_term;
-    int num1 = 0;
-    int num2 = 1;
-    int temp = 0;
+    long long n_term;
+    long long num1 = 0;
+    long long num2 = 1;
+    long long temp = 0;
     int i = 2;
 
     cout << "Enter the amount of terms in the Fibonacci series: ";
@@ -144,7 +144,7 @@ void iteration_function_9(){
         prime_checker = false;
     }else {
         do {
-            if (N % i == 0) {
+            if (N % i == 0 && i != N) {
                 prime_checker = false;
                 break;
             }
@@ -167,6 +167,11 @@ void iteration_function_10(){
     cout << "Enter your Number: ";
     cin >> num;
 
+    while (num < 0){
+        cout << "Negative numbers aren't allowed. Try again: ";
+        cin >> num;
+    }
+    
     if (num == 0){
         binary += "0";
     } else{

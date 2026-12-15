@@ -8,6 +8,7 @@
 #include <cstdlib>
 #include <ctime>
 #include <algorithm>
+#include <limits>
 
 
 void CREATE_MAIN_MENU(const std::vector<std::string> & choices, std::string title);

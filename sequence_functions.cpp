@@ -27,7 +27,7 @@ void sequence_function_2(){
 }
 
 void sequence_function_3(){
-    int num1, num2, sum, difference, product, quotient;
+    double num1, num2, sum, difference, product, quotient;
 	cout << "Enter first number: ";
 	cin >> num1;
 
@@ -42,10 +42,10 @@ void sequence_function_3(){
 }
 
 void sequence_function_4(){
-	double celcius, fahrenheit;
-	cout << "Enter the temperature in celcius: ";
-	cin >> celcius;
-    fahrenheit = celcius * 1.8 + 32;
+	double celsius, fahrenheit;
+	cout << "Enter the temperature in celsius: ";
+	cin >> celsius;
+    fahrenheit = celsius * 1.8 + 32;
 	cout << fahrenheit <<  " F";
 }
 
@@ -62,7 +62,7 @@ void sequence_function_5(){
 
 	cout << "Unit Price: ";
 	cin >> unit_price;
-	cout << "Unit_Sold: ";
+	cout << "Unit Sold: ";
 	cin >> unit_sold;
 
 	total_sales = unit_price * unit_sold;
@@ -86,7 +86,7 @@ void sequence_function_6(){
 }
 
 void sequence_function_7(){
-	int num, sq, cube;
+	double num, sq, cube;
 
 	cout << "Enter a number: ";
 	cin >> num;
@@ -119,7 +119,7 @@ void sequence_function_9(){
 	cout << "Diameter: ";
 	cin >> d;
 
-	r = d / 2;
+	r = d / 2.0;
 	circumference = PI * d;
 	area = PI * (r * r);
 
@@ -142,7 +142,7 @@ void sequence_function_10(){
 	cin >> c;
 
 	perimeter = a + b + c;
-	area = base * height / 2;
+	area = base * height / 2.0;
 
 	cout << "\nPerimeter:  " << perimeter << "\nArea: " << area;
 }
