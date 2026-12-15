@@ -1,6 +1,5 @@
 #include "functions.h"
-#include <thread>
-#include <chrono>
+
 
 using namespace std;
 
@@ -83,78 +82,77 @@ void appRun(){
                 switch (sequence_choice)
                 {
                 case 1:
+                    loadingWindow();
                     sequence_function_1();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
                 
                 case 2:
+                    loadingWindow();
                     sequence_function_2();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 3:
+                    loadingWindow();
                     sequence_function_3();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 4:
+                    loadingWindow();
                     sequence_function_4();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 5:
+                    loadingWindow();
                     sequence_function_5();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 6:
+                    loadingWindow();
                     sequence_function_6();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 7:
+                    loadingWindow();
                     sequence_function_7();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 8:
+                    loadingWindow();
                     sequence_function_8();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
                 
                 case 9:
+                    loadingWindow();
                     sequence_function_9();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 10:
+                    loadingWindow();
                     sequence_function_10();
-                    cout << "\nAutomatically going back to Sequence Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 11:
-                    cout << "Going Back to Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(2));
+                    exitWindow();
                     clearScreen();
                     break;
                 
@@ -181,79 +179,78 @@ void appRun(){
                 switch (selection_choice)
                 {
                 case 1:
+                    loadingWindow();
                     selection_function_1();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
                 
                 case 2:
+                    loadingWindow();
                     selection_function_2();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 3:
+                    loadingWindow();
                     selection_function_3();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 4:
+                    loadingWindow();
                     selection_function_4();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 5:
+                    loadingWindow();
                     selection_function_5();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 6:
+                    loadingWindow();
                     selection_function_6();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 7:
+                    loadingWindow();
                     selection_function_7();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 8:
+                    loadingWindow();
                     cin.ignore(numeric_limits<streamsize>::max(), '\n');
                     selection_function_8();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
                 
                 case 9:
+                    loadingWindow();
                     selection_function_9();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 10:
+                    loadingWindow();
                     selection_function_10();
-                    cout << "\nAutomatically going back to Selection Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 11:
-                    cout << "Going Back to Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(2));
+                    exitWindow();
                     clearScreen();
                     break;
                 
@@ -280,78 +277,77 @@ void appRun(){
                 switch (iteration_choice)
                 {
                 case 1:
+                    loadingWindow();
                     iteration_function_1();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
                 
                 case 2:
+                    loadingWindow();
                     iteration_function_2();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 3:
+                    loadingWindow();
                     iteration_function_3();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 4:
+                    loadingWindow();
                     iteration_function_4();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 5:
+                    loadingWindow();
                     iteration_function_5();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 6:
+                    loadingWindow();
                     iteration_function_6();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 7:
+                    loadingWindow();
                     iteration_function_7();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 8:
+                    loadingWindow();
                     iteration_function_8();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
                 
                 case 9:
+                    loadingWindow();
                     iteration_function_9();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 10:
+                    loadingWindow();
                     iteration_function_10();
-                    cout << "\nAutomatically going back to Iteration Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(3));
+                    waitForEnter();
                     clearScreen();
                     break;
 
                 case 11:
-                    cout << "Going Back to Main Menu...";
-                    this_thread::sleep_for(chrono::seconds(2));
+                    exitWindow();
                     clearScreen();
                     break;
                 

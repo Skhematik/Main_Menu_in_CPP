@@ -9,6 +9,8 @@
 #include <ctime>
 #include <algorithm>
 #include <limits>
+#include <thread>
+#include <chrono>
 
 
 void CREATE_MAIN_MENU(const std::vector<std::string> & choices, std::string title);
@@ -16,6 +18,12 @@ void CREATE_MAIN_MENU(const std::vector<std::string> & choices, std::string titl
 void clearScreen();
 
 bool ACCOUNT_LOGIN();
+
+void waitForEnter();
+
+void loadingWindow();
+
+void exitWindow();
 
 // SEQUENCE
 void sequence_function_1();

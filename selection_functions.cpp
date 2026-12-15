@@ -255,7 +255,6 @@ void selection_function_10(){
 
     cout << "Input a Letter: ";
     cin >> letter;
-    cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
     //checks whether or not the character is an alphabet or not
     if (isalpha(letter)) {
